@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this public technical documentation using the preferred report citation. Version 1.0.0 identifies the documentation, not the underlying software."
+version: "1.0.0"
+title: "GFET 4200A Automation: Technical Documentation"
+authors:
+  - family-names: Dias
+    given-names: Felipe de Assis
+    affiliation: "University of Granada (UGR), Spain"
+    orcid: "https://orcid.org/0000-0002-8001-3404"
+url: "https://github.com/fadiasFAD/gfet-4200a-automation-docs"
+abstract: "Documentation release v1.0.0 describes research software for GFET electrical characterization with Keithley 4200A/KXCI instrumentation, automated experimental protocols, electrical parameter extraction, comparative analysis and experimental traceability."
+keywords:
+  - technical documentation
+  - GFET
+  - scientific instrumentation
+  - measurement automation
+  - transfer-curve analysis
+preferred-citation:
+  type: report
+  title: "GFET 4200A Automation: Technical Documentation"
+  authors:
+    - family-names: Dias
+      given-names: Felipe de Assis
+      affiliation: "University of Granada (UGR), Spain"
+      orcid: "https://orcid.org/0000-0002-8001-3404"
+  version: "1.0.0"
+  year: 2026
+  institution:
+    name: "University of Granada (UGR), Spain"
+  url: "https://github.com/fadiasFAD/gfet-4200a-automation-docs"
